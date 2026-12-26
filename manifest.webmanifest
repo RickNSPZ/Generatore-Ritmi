@@ -1,6 +1,6 @@
 {
-  "name": "Genera frase",
-  "short_name": "Genera frase",
+  "name": "Prima vista",
+  "short_name": "Prima vista",
   "description": "Frasi musicali casuali per la lettura a prima vista",
   "lang": "it",
   "start_url": "./",
